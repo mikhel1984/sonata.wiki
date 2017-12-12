@@ -1,0 +1,11 @@
+**LuaCalculus** has its own system for documentation of the functions. Use _help(object)_ to see description. For standard function write its name, for example
+
+    help(sin)
+
+In order to get the list of functions in some module, like _array_, call
+
+    help(Arr)
+
+As a result, you will see the list of available functions that was documented, but only if the module was already downloaded. The given list is divided into sections to be more readable. If you want to get information about some function from the module, write its name together the module name, e.g. for _concat_ 
+
+    help(Arr.concat)
