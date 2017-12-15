@@ -48,3 +48,13 @@ New array can be obtained from two others using operation of concatenation along
 In order to subtract a part of elements, specify the lower and upper bounds
 
     d = a:sub({1,1,1},{-1,-1,2})
+
+There are at last two possibilities for the array visualisation. The firs one is the function 
+
+    a:fullstring(1,2)
+
+It will print the array as a sequence of 2D slices. In this example each slice will show the elements of the first and second axes in every possible combination of other indexes. Another approach is the using of iterator
+
+    for i,v in a:next() do print(v) end
+
+Variables _i_ and _v_ denotes index and value correspondingly. 
