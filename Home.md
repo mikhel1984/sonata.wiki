@@ -1,12 +1,12 @@
 **LuaCalculus** is a **Lua** based program for mathematical computations. It is also a library of objects and functions for solving the different mathematical tasks. Each module is independent from others and can be used standalone. 
 
 Following modules are available for now:
-* _array_ - multidimensional collections of elements
-* _bigint_ - arbitrary long integer numbers
-* _complex_ - complex numbers
+* [array](https://github.com/mikhel1984/lc/wiki/Example:-arrays) - multidimensional collections of elements
+* [bigint](https://github.com/mikhel1984/lc/wiki/Example:-bigint) - arbitrary long integer numbers
+* [complex](https://github.com/mikhel1984/lc/wiki/Example:-complex) - complex numbers
 * _gnuplot_ - use **Gnuplot** for creating images
-* _matrix_ - operations with matrices
-* _numeric_ - some numerical evaluations, such as integration, differentiation, solving equations
+* [matrix](https://github.com/mikhel1984/lc/wiki/Example:-matrix) - operations with matrices
+* [numeric](https://github.com/mikhel1984/lc/wiki/Example:-numeric) - some numerical evaluations, such as integration, differentiation, solving equations
 * _polynom_ - manipulations with polynomial objects
 * _rational_ - operations with rational numbers
 * _set_ - operations with sets
