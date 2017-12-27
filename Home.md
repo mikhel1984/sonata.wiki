@@ -8,7 +8,7 @@ Following modules are available for now:
 * [matrix](https://github.com/mikhel1984/lc/wiki/Example:-matrix) - operations with matrices
 * [numeric](https://github.com/mikhel1984/lc/wiki/Example:-numeric) - some numerical evaluations, such as integration, differentiation, solving equations
 * [polynom](https://github.com/mikhel1984/lc/wiki/Example:-polynom) - manipulations with polynomial objects
-* _rational_ - operations with rational numbers
+* [rational](https://github.com/mikhel1984/lc/wiki/Example:-rational) - operations with rational numbers
 * _set_ - operations with sets
 * _stat_ - some statistical functions
 * _units_ - units conversation and other operations
