@@ -7,7 +7,7 @@ Following modules are available for now:
 * _gnuplot_ - use **Gnuplot** for creating images
 * [matrix](https://github.com/mikhel1984/lc/wiki/Example:-matrix) - operations with matrices
 * [numeric](https://github.com/mikhel1984/lc/wiki/Example:-numeric) - some numerical evaluations, such as integration, differentiation, solving equations
-* _polynom_ - manipulations with polynomial objects
+* [polynom](https://github.com/mikhel1984/lc/wiki/Example:-polynom) - manipulations with polynomial objects
 * _rational_ - operations with rational numbers
 * _set_ - operations with sets
 * _stat_ - some statistical functions
