@@ -10,8 +10,8 @@ Following modules are available for now:
 * [polynom](https://github.com/mikhel1984/lc/wiki/Example:-polynom) - manipulations with polynomial objects
 * [rational](https://github.com/mikhel1984/lc/wiki/Example:-rational) - operations with rational numbers
 * [set](https://github.com/mikhel1984/lc/wiki/Example:-set) - operations with sets
-* _stat_ - some statistical functions
-* _units_ - units conversation and other operations
+* [stat](https://github.com/mikhel1984/lc/wiki/Example:-stat) - some statistical functions
+* [units](https://github.com/mikhel1984/lc/wiki/Example:-units) - units conversation and other operations
 
 Program includes a help system for most of functions and modules. It also can be easily translated to other languages by adding localisation files.
 
