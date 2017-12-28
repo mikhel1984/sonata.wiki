@@ -39,3 +39,5 @@ In case of nonlinear conversations should be defined special an appropriate func
     d:convert(function (x) 
                  return Unit(10*math.log((x/Unit(1,'mW')):simp(), 10), 'dBm')
               end) 
+
+Function _simp()_ is used to reduce common units if they exist in result. 
