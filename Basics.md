@@ -17,7 +17,7 @@ Note that the names of the constants (_pi,_e etc.) start from underscore. Additi
     lctype(obj)           -- return type of the standard or LuaCalculus object
     flip(tbl)             -- print the table content, for long lists it asks about continuation
 
-If you have some script, call it with the help of standard function
+If you have a script, call it with the help of standard function
 
     dofile 'script_name'
 
