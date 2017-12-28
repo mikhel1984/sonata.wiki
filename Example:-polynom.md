@@ -4,8 +4,8 @@ This module allows you to perform operations with polynomials.
 
 First of all, you should define polynomial object
 
-    a = Poly(1,2,3,4)       -- x^3+2*x^2+3*x+4
-    b = Poly(1,1)           -- x+1
+    a = Poly {1,2,3,4}      -- x^3+2*x^2+3*x+4
+    b = Poly {1,1}          -- x+1
     c = a:copy()
     d = Poly.coeff{-1,1,0}  -- when the roots are known: x(x-1)(x+1)
 
@@ -13,10 +13,6 @@ In order to get polynomial value in some point _x_, call
 
     a:val(1)
     a(1)                    -- the same as a:val(1)
-
-Order of the polynomial
-
-    #a
 
 Some arithmetic operations are available.
 
@@ -43,4 +39,4 @@ Real roots can be found using the following function.
 
 Polynomial can be presented also in human-friendly form.
 
-    a:equation('s')          -- use variable 's' in string
+    a:str('s')          -- use variable 's' in string, default is 'x'
