@@ -1,0 +1,29 @@
+Module contains some functions for the statistical analyze of the data.
+
+    import 'stat'
+
+Data should be represented as **Lua** table. Weights are also could be defined.
+
+    X = {3,2,5,6,3,4,3,1}     -- data
+    w = {1,1,0,1,2,2,1,1}     -- weights
+
+Typical characteristics. 
+
+    Stat.max(X)               -- maximum value and index
+    Stat.median(X)            -- median of the set
+    Stat.freq(X)              -- table of frequencies 
+    Stat.sum(X,w)             -- sum of values
+
+Most functions in this module can work with and without weights. 
+
+    Stat.mean(X,w)            -- mean value
+    Stat.geomean(X)           -- geometric mean
+    Stat.harmean(X,w)         -- harmonic mean
+
+    Stat.std(X,w)             -- standard deviation and variance
+    Stat.stdcorr(X)           -- corrected standard deviation and variance
+
+    Stat.cmoment(2,X)         -- central moment
+    Stat.moment(3,X,w)        -- non-central moment 
+
+    
