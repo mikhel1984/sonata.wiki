@@ -10,7 +10,11 @@ Since **LuaCalculus** is not a standalone program, follow **Lua** rules and synt
     c = sqrt(a^2+b^2)
     sin(_pi/4)
 
-Note that the names of the constants (_pi,_e etc.) start from underscore. Additional functionality can be achieved with the help of special modules. 
+Note that the names of the constants (_pi,_e etc.) start from underscore. Additional functionality can be achieved with the help of special modules. Call
+
+    help()
+
+in order to get the information about available functions.
 
     There are some additional functions, that could be useful, for example, for debugging. 
 
