@@ -10,7 +10,7 @@ Every module includes table _about_. Functions are the keys of this table, while
 
 In modules instead of 'base' is typically used variable _help.BASE_ with the same string.
 
-You also can add 
+You also can add your function into the test block (represented as a multiline comment, encapsulated into `--[[!! ... ]]` elements). Each test block is separated from others using blank line. Result of calculation should be saved into variable _ans_. The expected value is separated with 'arrow', --> means strict equality and --~ is approximate equality. 
 
 ### How to add new module
 Of course, you can write standard **Lua** module and call it using _require()_ function. But in order to integrate it into **LuaCalc** architecture, you should follow some rules.
@@ -21,5 +21,16 @@ First of all, create a new file in the _liblc_ folder. The easiest way to do it 
 
 First argument after the flag _new_ is the module name (for example _matrix_) and the second is its short alias (e.g. _Mat_). Note that in the existing modules alias starts from capital letter. 
 
-The result will be saved to the _liblc_ with extension _lua_. Open it with any text editor. File contains three main blocks: description, testing and module definition.  
+The result will be saved to the _liblc_ with extension _lua_. Open it with any text editor. File contains three main blocks: description, testing and module definition. Description is represented in **LuaDoc** form, as like as functions comments. For tests see previous section. As for module logic, the template contains some base fields and examples, which you can delete if you want. It also contains base functionality for the help system, it is better not to remove it. 
+
+The second step is adding the new module to the table _import_ in file _calc.lua_. Just add it in form
+
+    -- modules
+    import = {
+        ...
+    my_module = "Alias",
+        ...
+    } 
+
+and it will be available for use in **LuaCalculus**.
 
