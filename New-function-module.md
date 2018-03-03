@@ -17,11 +17,11 @@ Of course, you can write standard **Lua** module and call it using _require()_ f
 
 First of all, create a new file in the _liblc_ folder. The easiest way to do it is to call the **LuaCalculus** template generation.
 
-    lua calc.lua -new my_module Alias
+    lua calc.lua -new my_module Alias "Description"
 
-First argument after the flag _new_ is the module name (for example _matrix_) and the second is its short alias (e.g. _Mat_). Note that in the existing modules alias starts from capital letter. 
+First argument after the flag _new_ is the module name (for example _matrix_), the second is the short alias (e.g. _Mat_), the third one is a string with short module description. Note that in the existing modules alias starts from capital letter, but it is just a recommendation. 
 
-The result will be saved to the _liblc_ with extension _lua_. Open it with any text editor. File contains three main blocks: description, testing and module definition. Description is represented in **LuaDoc** form, as like as functions comments. For tests see previous section. As for module logic, the template contains some base fields and examples, which you can delete if you want. It also contains base functionality for the help system, it is better not to remove it. 
+The result will be saved to the _liblc_ directory with extension _lua_. Open it with any text editor. File contains three main blocks: description, testing and module definition. Description is represented in **LuaDoc** form, as like as functions comments. For tests see previous section. As for module logic, the template contains some base fields and examples, which you can delete if you want. It also contains base functionality for the help system, it is better not to remove it. 
 
 The second step is adding the new module to the table _import_ in file _calc.lua_. Just add it in form
 
