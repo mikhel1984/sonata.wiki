@@ -4,28 +4,33 @@ Matrices are a powerful tool in many areas of science and technology. Many matri
 
 The numbering of elements starts from 1. Matrices are sparse by default.
 
-The constructor accepts matrix elements row by row. 
+The constructor accepts elements as a table with a matrix row. 
 
-    a = Mat({1,2},{3,4})
+    a = Mat {{1,2},{3,4}}
     b = a:copy()
 
-Vector can be obtained both in explicit form and using special function 
+Vector can be obtained both in explicit form and using special function, which accepts table 
 
-    c = Mat.V(1,2,3)        -- Mat({1},{2},{3})
+    c = Mat.V {1,2,3}        -- Mat {{1},{2},{3}}
 
 Number of elements can be found using function
 
     c:size()                -- return number of rows and columns 
 
-Special getters and setters are defined for interaction with matrix objects. 
+You can use standard Lua notation in order to get and set values. But in this case there is no index checking.
+
+    tmp = a[2][1]           -- 3
+    a[2][1] = 10
+
+Special getters and setters are defined for interaction with matrix objects. They are more slow, but also more flexible. They perform index checking, work with negative indexes and single index for vectors.  
 
     a:get(1,2)              -- get element from row = 1, column = 2
     a:set(2,1)(25)          -- set 25 to row = 2, column = 1
 
-Standard **Lua** access operation, like _a[1][2]_ can return nil or even lead to error because only nonzero elements are presented in the matrix. In order to have possibility to use such notation, convert matrix into dense form. 
+Program tries to make matrices sparse, i.e. only non-zero elements are really presented. But it is possible to convert matrix into dense form.   
 
     a:dense()               -- return full (dense) matrix
-    a:sparse()              -- return matrix with nonzero elements only
+    a:sparse()              -- return matrix with non-zero elements only
 
 Some additional matrix generators.
 
@@ -45,7 +50,7 @@ Matrix specific operations.
     a:pinv()               -- return pseudo inverse of the given matrix
     a:lu()                 -- LU decomposition
     a:cholesky()           -- Cholesky decomposition
-    a:rref(Mat.V(5,6))     -- perform Gauss transformation to solve the equation
+    a:rref(Mat.V {5,6})     -- perform Gauss transformation to solve the equation
     a:diag()               -- return elements of the main diagonal
 
 Arithmetic operations. 
@@ -55,11 +60,12 @@ Arithmetic operations.
     a * b
     a / b      -- a * b:inv()
     a ^ 3
+    a ^ -1     -- a:inv()
     -- vector operations
-    c:cross(Mat.V(3,4,5))    -- cross product
-    c:dot(Mat.V(3,4,5))      -- scalar product
+    c:cross(Mat.V{3,4,5})    -- cross product
+    c:dot(Mat.V{3,4,5})      -- scalar product
 
-There are some methods that allows to apply given function to the all elements of matrix.
+There are some methods that allows to apply given function to all elements of a matrix.
 
     a:map(function (x) return x^2 end) -- return new matrix with squares of the elements
     a:map_ex(function (x,r,c) return x*r*c end) -- functions depends not only on the value, but also on the indexes
