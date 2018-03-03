@@ -19,4 +19,7 @@ Runge-Kutta method (ode45) is implemented for solving the differential equations
     Num.ode(function (x,y) return x*y end, 
             0, 1, 3)                                -- find solution for x = [0,3], where y(0) = 1
 
-The method returns table of intermediate points (x,y) and value of the function y(x) in the last point.  
+The method returns table of intermediate points (x,y) and value of the function y(x) in the last point. Higher order ODE can be solved with the help of matrix representation. For example, for equation y''-2y'+2' = 1 we can introduce variables x1 = y, x2 = y', then x1' = x2 and x2' = 1+2*x2-2*x1.
+
+    myode = function (t,x) return Mat.V {x(2), 1+2*x(2)-2*x(1)} end
+    y, x  = Num.ode(myode, 0, Mat.V {3,2}, 2, 0.2)  
