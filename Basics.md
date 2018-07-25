@@ -1,10 +1,10 @@
-**LuaCalculus** works in standard **Lua** interpreter. It redefines names of the basic mathematical functions to simplify their usage. It also introduces some additional methods, that are not a part of the standard library, and perform localization. Call the program using 
+**Sonata** works in standard **Lua** interpreter. It redefines names of the basic mathematical functions to simplify their usage. It also introduces some additional methods, that are not a part of the standard library, and perform localization. Call the program using 
 
     lua -i calc.lua
 
 In **Unix** you also can make the file executable. 
 
-Since **LuaCalculus** is not a standalone program, follow **Lua** rules and syntax when you work with it. 
+Since **Sonata** is not a standalone program, follow **Lua** rules and syntax when you work with it. 
 
     a,b = 3, 4
     c = sqrt(a^2+b^2)
@@ -18,7 +18,7 @@ in order to get the information about available functions.
 
     There are some additional functions, that could be useful, for example, for debugging. 
 
-    lctype(obj)           -- return type of the standard or LuaCalculus object
+    lctype(obj)           -- return type of the standard or **Sonata** object
     flip(tbl)             -- print the table content, for long lists it asks about continuation
 
 If you have a script, call it with the help of standard function
