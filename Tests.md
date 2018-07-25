@@ -1,4 +1,4 @@
-Almost every module of **LuaCalculus** has a set of commands for its testing. If you want to check the correctness of the program, call 
+Almost every module of **Sonata** has a set of commands for its testing. If you want to check the correctness of the program, call 
 
     lua calc.lua -test
 
