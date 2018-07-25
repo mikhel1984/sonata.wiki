@@ -1,5 +1,5 @@
 ### How to set language
-**LuaCalculus** uses _lng_-files to define the translation of the dialogue and help messages. This files are placed in the folder _locale_. If you found the desired language in this folder, open _calc.lua_ in text editor, replace _ru.lng_ with the correspondent file name and remove the comments (sign -- in the beginning of the line). For example, the result can be the following
+**Sonata** uses _lng_-files to define the translation of the dialogue and help messages. This files are placed in the folder _locale_. If you found the desired language in this folder, open _calc.lua_ in text editor, replace _ru.lng_ with the correspondent file name and remove the comments (sign -- in the beginning of the line). For example, the result can be the following
 
     -- Uncomment to set the localisation file.
     LOCALISATION_FILE = "eo.lng"
