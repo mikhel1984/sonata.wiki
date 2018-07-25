@@ -1,5 +1,5 @@
 ### How to add function
-Since **LuaCalculus** modules are standard **Lua** modules, you just need to write the function in **Lua** without any additional requirements. But if you want also add description, remember about some key points. 
+Since **Sonata** modules are standard **Lua** modules, you just need to write the function in **Lua** without any additional requirements. But if you want also add description, remember about some key points. 
 
 Every module includes table _about_. Functions are the keys of this table, while the values are sequences of three strings: function name, function description and the name of subsection (subsection names are predefined in module _help_, but you can introduce your own, if you wish). For example, if you write the function for QR transform of the matrices, the result can be the following. 
 
@@ -13,9 +13,9 @@ In modules instead of 'base' is typically used variable _help.BASE_ with the sam
 You also can add your function into the test block (represented as a multiline comment, encapsulated into `--[[!! ... ]]` elements). Each test block is separated from others using blank line. Result of calculation should be saved into variable _ans_. The expected value is separated with 'arrow', --> means strict equality and --~ is approximate equality. 
 
 ### How to add new module
-Of course, you can write standard **Lua** module and call it using _require()_ function. But in order to integrate it into **LuaCalc** architecture, you should follow some rules.
+Of course, you can write standard **Lua** module and call it using _require()_ function. But in order to integrate it into **Sonata** architecture, you should follow some rules.
 
-First of all, create a new file in the _liblc_ folder. The easiest way to do it is to call the **LuaCalculus** template generation.
+First of all, create a new file in the _liblc_ folder. The easiest way to do it is to call the **Sonata** template generation.
 
     lua calc.lua -new my_module Alias "Description"
 
@@ -32,5 +32,5 @@ The second step is adding the new module to the table _import_ in file _calc.lua
         ...
     } 
 
-and it will be available for use in **LuaCalculus**.
+and it will be available for use in **Sonata**.
 
