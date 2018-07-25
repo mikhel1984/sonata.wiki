@@ -1,4 +1,4 @@
-**LuaCalculus** has its own system for documentation of the functions. Use _help(object)_ to see description. Calling it without any arguments will show you all available functions and modules.
+**Sonata** has its own system for documentation of the functions. Use _help(object)_ to see description. Calling it without any arguments will show you all available functions and modules.
 
     help()
 
