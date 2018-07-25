@@ -1,4 +1,4 @@
-**LuaCalculus** is a **Lua** based program for mathematical computations. It is also a library of objects and functions for solving the different mathematical tasks. Each module is independent from others and can be used standalone. 
+**Sonata LC** is a **Lua** based program for mathematical computations. It is also a library of objects and functions for solving the different mathematical tasks. Each module is independent from others and can be used standalone. 
 
 Following modules are available for now:
 * [array](https://github.com/mikhel1984/lc/wiki/Example:-arrays) - multidimensional collections of elements
