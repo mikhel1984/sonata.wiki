@@ -7,7 +7,7 @@
 ### How to create new localization file
 In order to create new _lng_-file, call
 
-    lua calc.lua --lng language_notation
+    lua sonata.lua --lng language_notation
 
 The _language notation_ can be arbitrary but it is better to use standard variants like _fr_, _es_, etc. Your file with name _notation.lng_ will be saved into _locale_ folder. Flag --lng can be reduced to -L. 
 
@@ -25,11 +25,11 @@ Only uncommented lines will take part in localization, so you can translate only
 ### How to update _lng_-file
 Command for updating is the same as for creating new file. For example, for Esperanto call
 
-    lua calc.lua -L eo
+    lua sonata.lua -L eo
 
 All new strings will be commented and written in English. Remember that the sequence of lines will be changed. 
 
 ### How to know the current localization 
 Call _lng_ command without additional arguments, i.e.
 
-    lua calc.lua -L
+    lua sonata.lua -L
