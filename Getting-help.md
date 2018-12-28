@@ -42,4 +42,4 @@ or
 
     lua sonata.lua --help
 
-to see available options for _Sonata LC_ and some additional information.
+to see available options for **Sonata** and some additional information.
