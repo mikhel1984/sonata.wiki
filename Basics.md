@@ -1,20 +1,53 @@
-**Sonata** works in standard **Lua** interpreter. It redefines names of the basic mathematical functions to simplify their usage. It also introduces some additional methods, that are not a part of the standard library, and perform localization. Call the program using 
+**Sonata LC** can be used in several modes. 
 
-    lua -i calc.lua
+### Interactive mode
+You can interact with **Sonata** in **Matlab**-like style. There are two ways to call the program, each has its preferences and drasbacks. Default call uses interpreter, defined in **Sonata**:
 
-In **Unix** you also can make the file executable. 
+    lua sonata.lua
 
-Since **Sonata** is not a standalone program, follow **Lua** rules and syntax when you work with it. 
+_Pros_
+* the same input format for all **Lua** 5.* versions
+* ability to write log of the session
+* result of last operation is in variable _ans
+* in case of text coloring errors are red
+
+_Cons_ 
+* errors of interpretation are possible
+* takes a little more time
+* history (button "arrow up" doesn't work)
+
+Second approach uses standard **Lua** interpreter.
+
+    lua -i sonata.lua
+
+_Pros_
+* stable
+* fast
+* history works
+
+_Cons_
+* log and variable _ans don't work
+* in **Lua** 5.1 and 5.2 start your call from "=" sign
+
+You can perform different arithmetical operations as in another mathematical programs, but follow **Lua** rules and syntax. 
 
     a,b = 3, 4
     c = sqrt(a^2+b^2)
     sin(_pi/4)
 
-Note that the names of the constants (_pi,_e etc.) start from underscore. Additional functionality can be achieved with the help of special modules. Call
+Note that the names of the constants (_pi,_e etc.) start from underscore. Common functions like _sin_ can be called without prefixes. Some useful methods are defined in module _lc_ which is loaded when you call the program. For example, use  
+
+    lc.show(tbl)
+
+to get contents of the object _tbl_. Additional functionality can be achieved with the help of special modules. Call
 
     help()
 
-in order to get the information about available functions.
+in order to get the information about available functions, and 
+
+    help(import)
+
+to show the list of modules.
 
     There are some additional functions, that could be useful, for example, for debugging. 
 
@@ -25,7 +58,22 @@ If you have a script, call it with the help of standard function
 
     dofile 'script_name'
 
-Another way to execute it is to write name (or names) of the file in program arguments. In this case program will be closed after execution of the last file.
+or its synonym
 
-    lua calc.lua 'file1' 'file2' etc. 
+    run 'script_name'
+
+### File execution
+Another way to execute your scripts is to write file name (or names) in program arguments. In this case program will be closed after execution of the last file.
+
+    lua sonata.lua 'file1' 'file2' etc. 
+
+**Sonata** has special type of files with extention _.note_. 
+
+    lua sonata.lua your_file.note
+
+In fact, it is simple **Lua** commands, which are executed line by line. All comments will be shown, as well as results of expressions. In case of string 
+
+    -- PAUSE
+
+execution will be paused. Print _Enter_ to contiune it or write some expression for execution, for example, you can check the value of variable or execute any function.
     
