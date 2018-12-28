@@ -1,3 +1,5 @@
+### Online help
+
 **Sonata** has its own system for documentation of the functions. Use _help(object)_ to see description. Calling it without any arguments will show you all available functions and modules.
 
     help()
@@ -14,8 +16,22 @@ As a result, you will see the list of available functions that was documented, b
 
     help(Arr.concat)
 
-Every module has list of operations for testing its functionality. This list can be used as an example of the module usage. It can be opened from the interpreter with the help of function
+### Offline help
 
-    example('array')
+The program folder contains file _help.html_ with function descriptions and examples of application. This file can be generated from source code using commands 
 
-where argument is a module name. The function works even if the module was not loaded.
+    lua sonata.lua --doc 
+
+or 
+
+    lua sonata.lua -D
+
+If localization is defined (parameter _LC_LOCALIZATION_ is uncommented), help page will be saved with defined language.
+
+### Quick review
+
+Run file _intro.note_ with command 
+
+    lua sonata.lua intro.note
+
+It contains small review of available functions and modules with ability of interaction. 
