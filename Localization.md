@@ -1,17 +1,17 @@
 ### How to set language
-**Sonata** uses _lng_-files to define the translation of the dialogue and help messages. This files are placed in the folder _locale_. If you found the desired language in this folder, open _calc.lua_ in text editor, replace _ru.lng_ with the correspondent file name and remove the comments (sign -- in the beginning of the line). For example, the result can be the following
+**Sonata** uses _lng_-files to define the translation of the dialogue and help messages. These files are placed in the folder _locale_. If you have found the desired language in this folder, open _sonata.lua_ in text editor, replace _ru.lng_ with the correspondent file name and remove the comments (sign -- in the beginning of the line). For example, the result can be the following
 
     -- Uncomment to set the localisation file.
-    LOCALISATION_FILE = "eo.lng"
+    LC_LOCALISATION = "eo.lng"
 
 ### How to create new localization file
 In order to create new _lng_-file, call
 
-    lua calc.lua -lang language_notation
+    lua calc.lua --lng language_notation
 
-The language notation can be arbitrary but it is better to use standard variants like _fr_, _es_, etc. Your file with name _notation.lng_ will be saved into _locale_ folder. 
+The _language notation_ can be arbitrary but it is better to use standard variants like _fr_, _es_, etc. Your file with name _notation.lng_ will be saved into _locale_ folder. Flag --lng can be reduced to -L. 
 
-Open your file in text editor. Structure of this file is a **Lua** table, where keys are the names of functions and values are description. All strings are written in English and commented, single lines are commented with sign --, while for multiline --[=[ _some text_ ]=]. In order to prepare file for localization, translate descriptions and remove the comment signs. For example 
+Open your file in text editor. The file has structure of **Lua** table, where keys are the names of functions and values are descriptions. All strings are written in English and commented, single lines are commented with sign --, while for multiline --[=[ _some text_ ]=]. In order to prepare file for localization, translate descriptions and remove the comment signs. For example 
 
     -------------- main.lua ---------
     Main = {
@@ -20,16 +20,16 @@ Open your file in text editor. Structure of this file is a **Lua** table, where 
         ...
     },
 
-Only uncommented lines will take part in localization, so you can translate only part of the file. 
+Only uncommented lines will take part in localization, so you can translate only part of the file. Don't forget to add language title and your name on the top of file!
 
 ### How to update _lng_-file
 Command for updating is the same as for creating new file. For example, for Esperanto call
 
-    lua calc.lua -lang eo
+    lua calc.lua -L eo
 
 All new strings will be commented and written in English. Remember that the sequence of lines will be changed. 
 
 ### How to know the current localization 
-Call _lang_ command without additional arguments, i.e.
+Call _lng_ command without additional arguments, i.e.
 
-    lua calc.lua -lang
+    lua calc.lua -L
