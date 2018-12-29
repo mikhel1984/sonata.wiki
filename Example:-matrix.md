@@ -27,7 +27,7 @@ Special getters are defined for interaction with matrix objects. They are more s
     a:get(1,2)              -- get element from row = 1, column = 2
     a:get(2,-1)             -- get element from row = 2, column = 2
     a({},1}                 -- get first column, a(...) is the same as a:get(...)
-    a(2,{2,1,-1})           -- inverted second column
+    a(2,{2,1,-1})           -- inverted second row
 
 Some additional matrix generators.
 
