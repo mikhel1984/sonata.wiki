@@ -12,7 +12,7 @@ Following modules are available for now:
 * [bigint](https://github.com/mikhel1984/sonata/wiki/Example:-bigint) - arbitrary long integer numbers
 * [complex](https://github.com/mikhel1984/sonata/wiki/Example:-complex) - complex numbers
 * [const](https://github.com/mikhel1984/sonata/wiki/Example:-const) - collection of constants
-* _files_ - routines for working with data files
+* [files](https://github.com/mikhel1984/sonata/wiki/Example:-files) - routines for working with data files
 * [gnuplot](https://github.com/mikhel1984/sonata/wiki/Example:-gnuplot) - use **Gnuplot** for creating images
 * [matrix](https://github.com/mikhel1984/sonata/wiki/Example:-matrix) - operations with matrices
 * [numeric](https://github.com/mikhel1984/sonata/wiki/Example:-numeric) - some numerical evaluations, such as integration, differentiation, solving equations
