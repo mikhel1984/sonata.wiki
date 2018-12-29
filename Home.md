@@ -18,7 +18,6 @@ Following modules are available for now:
 * [numeric](https://github.com/mikhel1984/sonata/wiki/Example:-numeric) - some numerical evaluations, such as integration, differentiation, solving equations
 * [polynom](https://github.com/mikhel1984/sonata/wiki/Example:-polynom) - manipulations with polynomial objects
 * [rational](https://github.com/mikhel1984/sonata/wiki/Example:-rational) - operations with rational numbers
-* [set](https://github.com/mikhel1984/sonata/wiki/Example:-set) - operations with sets
 * _special_ - special functions
 * [stat](https://github.com/mikhel1984/sonata/wiki/Example:-stat) - some statistical functions
 * _struct_ - base data structures
