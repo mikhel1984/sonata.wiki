@@ -21,9 +21,12 @@ Most functions in this module can work with and without weights.
     Stat.harmean(X,w)         -- harmonic mean
 
     Stat.std(X,w)             -- standard deviation and variance
-    Stat.stdcorr(X)           -- corrected standard deviation and variance
-
-    Stat.cmoment(2,X)         -- central moment
+    
     Stat.moment(3,X,w)        -- non-central moment 
+
+Parameters of distribution are also available here.
+
+    Stat.tpdf(2, 3.3)         -- probability density function for Student distribution
+    Stat.poisscdf(3, 0.5)     -- cumulative density function for Poisson distribution
 
     
