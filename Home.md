@@ -14,6 +14,7 @@ Following modules are available for now:
 * [const](https://github.com/mikhel1984/sonata/wiki/Example:-const) - collection of constants
 * [files](https://github.com/mikhel1984/sonata/wiki/Example:-files) - routines for working with data files
 * [gnuplot](https://github.com/mikhel1984/sonata/wiki/Example:-gnuplot) - use **Gnuplot** for creating images
+* [graph](https://github.com/mikhel1984/sonata/wiki/Example:-graph) - simple operations with graphs
 * [matrix](https://github.com/mikhel1984/sonata/wiki/Example:-matrix) - operations with matrices
 * [numeric](https://github.com/mikhel1984/sonata/wiki/Example:-numeric) - some numerical evaluations, such as integration, differentiation, solving equations
 * [polynom](https://github.com/mikhel1984/sonata/wiki/Example:-polynom) - manipulations with polynomial objects
