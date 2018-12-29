@@ -1,0 +1,14 @@
+**Sonata** provides special type of files which allows to work in more interactive way. Such files have extention _.note_ or _.notes_. In fact, it is **Lua** scripts, but syntax corresponds to live interaction with interpretator. In case of _note_-files line commenta are printed as is, equations are evaluated in they return some result, the will be printed too. There are two special types of line comments:
+* "-- [tab] Some text" is a title, in case of coloring it will be bold
+* "-- PAUSE" break the execution and switch program to interactive mode, after that you either can push _Enter_ button to continue script execution, or print any command
+
+For example, you have following _note_-file
+
+    --    Test
+    a = 1
+    b = 2
+    -- get result
+    a + b
+    -- PAUSE
+
+First line is a title, second and third will be executed (and shown) but without any result, fourth line will be printed as is, then you will see result of sum operation, and at the _PAUSE_ line program will be switched into interactive mode.
