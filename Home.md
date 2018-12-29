@@ -20,7 +20,7 @@ Following modules are available for now:
 * [rational](https://github.com/mikhel1984/sonata/wiki/Example:-rational) - operations with rational numbers
 * [special](https://github.com/mikhel1984/sonata/wiki/Example:-special) - special functions
 * [stat](https://github.com/mikhel1984/sonata/wiki/Example:-stat) - some statistical functions
-* _struct_ - base data structures
+* [struct](https://github.com/mikhel1984/sonata/wiki/Example:-struct) - base data structures
 * [units](https://github.com/mikhel1984/sonata/wiki/Example:-units) - units conversation and other operations
 
 Program includes a help system for most of functions and modules. It also can be easily translated to other languages by adding localisation files.
