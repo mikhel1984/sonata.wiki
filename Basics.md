@@ -1,4 +1,4 @@
-**Sonata LC** can be used in several modes. 
+**Sonata LC** is a **Lua** based program for mathematical calculations. It can be used in several ways. 
 
 ### Interactive mode
 You can interact with **Sonata** in **Matlab**-like style. There are two ways to call the program, each has its preferences and drasbacks. Default call uses interpreter, defined in **Sonata**:
