@@ -11,7 +11,7 @@ Following modules are available for now:
 * [array](https://github.com/mikhel1984/sonata/wiki/Example:-arrays) - multidimensional collections of elements
 * [bigint](https://github.com/mikhel1984/sonata/wiki/Example:-bigint) - arbitrary long integer numbers
 * [complex](https://github.com/mikhel1984/sonata/wiki/Example:-complex) - complex numbers
-* _const_ - collection of constants
+* [const](https://github.com/mikhel1984/sonata/wiki/Example:-const) - collection of constants
 * _files_ - routines for working with data files
 * [gnuplot](https://github.com/mikhel1984/sonata/wiki/Example:-gnuplot) - use **Gnuplot** for creating images
 * [matrix](https://github.com/mikhel1984/sonata/wiki/Example:-matrix) - operations with matrices
