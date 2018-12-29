@@ -1,4 +1,4 @@
-**LuaCalculus** provides an interface for interaction with **Gnuplot** (at least for **Unix**-like systems). 
+**Sonata** provides an interface for interaction with **Gnuplot** (at least for **Unix**-like systems). 
 
     import 'gnuplot'
 
@@ -38,7 +38,7 @@ In order to build surface, set appropriate flag.
          xrange={-5,5}, yrange={-5,5},
          {'x^2+y^2'}}
         
-Only part of **Gnuplot** options are predefined in **LuaCalculus**. You can choose your table with the help of function
+Only part of **Gnuplot** options are predefined in **Sonata**. You can choose your table with the help of function
 
     Gnu.isavailable(a)
 
