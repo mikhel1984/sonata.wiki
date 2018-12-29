@@ -11,4 +11,4 @@ For example, you have following _note_-file
     a + b
     -- PAUSE
 
-First line is a title, second and third will be executed (and shown) but without any result, fourth line will be printed as is, then you will see result of sum operation, and at the _PAUSE_ line program will be switched into interactive mode.
+First line is a title, second and third will be executed (and shown) but without any result, fourth line will be printed as is, then you will see result of sum operation, and at the _PAUSE_ line the program will be switched into interactive mode.
