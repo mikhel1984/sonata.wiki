@@ -9,7 +9,7 @@ Creation of new numbers.
 
 In order to get decimal representation, call
 
-    a:decimal()
+    a:val()
 
 Numerator and denominator could be obtained with the help of the following functions.
 
@@ -30,7 +30,6 @@ Comparison also works.
     a ~= b
     a <= a
 
-Module also contains couple of functions for integer numbers.
+Auxilary method.
 
-    Rat.gcd(125,65)           -- greatest common division
-    Rat.prime(100)            -- list of prime numbers from 1 to 100
+    Rat.gcd(125,65)           -- greatest common division    
