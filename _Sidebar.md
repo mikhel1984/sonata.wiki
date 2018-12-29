@@ -27,4 +27,5 @@ Modules
 * [Rational numbers](https://github.com/mikhel1984/sonata/wiki/Example:-rational)
 * [Special functions](https://github.com/mikhel1984/sonata/wiki/Example:-special)
 * [Elements of statistic](https://github.com/mikhel1984/sonata/wiki/Example:-stat)
+* [Data structures](https://github.com/mikhel1984/sonata/wiki/Example:-struct)
 * [Units of measurement](https://github.com/mikhel1984/sonata/wiki/Example:-units)
