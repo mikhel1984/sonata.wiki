@@ -4,7 +4,7 @@ The project follows the principles:
 * Simple console-based tool for mathematical calculations.
 * Portability because the program is written in pure **Lua** without external libraries.
 * As intuitive as possible interface. Most functions have **Matlab**-like names. 
-* An ability to customize program by extension or localization. 
+* Ability to customize program by extension or localization. 
 * **Sonata** tries to use **Lua** efficiently, taking into account its possibilities and restrictions. 
 
 Following modules are available for now:
