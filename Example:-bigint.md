@@ -1,4 +1,4 @@
-**LuaCalculus** has possibility to work with arbitrary precision integers with the help of appropriate module.
+**Sonata** has possibility to work with arbitrary precision integers with the help of appropriate module.
 
     import 'bigint'
 
@@ -10,7 +10,7 @@ There are two possible constructors for big integers, based on numbers and strin
 
 In order to get the value of big integer, use an appropriate method. The result depends on the length of the number.
 
-    a:tonumber()
+    a:val()
 
 Number of digits can be found using 'get length' method
 
@@ -25,7 +25,7 @@ You can use standard arithmetical operations.
     a % b   -- remainder of division
     a ^ b
 
-Comparison is also available.
+Comparisons are also available.
 
     a == b
     a > b
@@ -37,7 +37,7 @@ But in order to check equality between big integer and standard **Lua** number, 
 
 because for comparison with numbers default **Lua** mechanisms are used. There are also some specific implementations of typical functions like
 
-    a:factorial()
+    a:fact()
     b:abs() 
 
 Long number can be represented in more human readable form with the help of function
