@@ -6,7 +6,7 @@ Default alias for this module is _Arr_. You can create an empty array by definin
 
     a = Arr {2,3,4}
 
-Note that the argument here is a table. Arrays in **LuaCalculus** are sparse, so this operation doesn't allocate memory for all the elements. In order to set some value, specify its index (also in form of **Lua** table). The numbering starts with 1. Negative index denotes numeration from the 'end'.
+Note that the argument here is a table. Arrays in **Sonata** are sparse, so this operation doesn't allocate memory for all the elements. In order to set some value, specify its index (also in form of **Lua** table). The indexation starts with 1. Negative index denotes numeration from the 'end'.
 
     a:set({1,2,1}, 4)
 
@@ -28,7 +28,7 @@ In order to get dimension, call
 
 The result will be a table. Sizes of two arrays can be compared using 
 
-    a:isequal(b)
+    a:isEqual(b)
 
 Arithmetic operations perform actions element-wise.
 
@@ -39,7 +39,7 @@ Arithmetic operations perform actions element-wise.
 Arbitrary function for element-wise operations can be applied to an array or couple of arrays with the help of _map_ and _apply_
 
     a:map(function (x) return 10*x end)
-    Arr.apply(a,b, function (x,y) return x*y end)
+    Arr.apply(function (x,y) return x*y end, a, b)
 
 New array can be obtained from two others using operation of concatenation along the given axes
 
@@ -49,11 +49,7 @@ In order to subtract a part of elements, specify the lower and upper bounds
 
     d = a:sub({1,1,1},{-1,-1,2})
 
-There are at last two possibilities for the array visualisation. The firs one is the function 
-
-    a:fullstring(1,2)
-
-It will print the array as a sequence of 2D slices. In this example each slice will show the elements of the first and second axes in every possible combination of other indexes. Another approach is the using of iterator
+Elements of array can be obtained with the help of iterator method _next_:
 
     for i,v in a:next() do print(v) end
 
