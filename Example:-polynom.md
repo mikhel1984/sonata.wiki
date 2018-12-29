@@ -7,7 +7,7 @@ First of all, you should define polynomial object
     a = Poly {1,2,3,4}      -- x^3+2*x^2+3*x+4
     b = Poly {1,1}          -- x+1
     c = a:copy()
-    d = Poly.coeff{-1,1,0}  -- when the roots are known: x(x-1)(x+1)
+    d = Poly.build{-1,1,0}  -- when the roots are known: x(x-1)(x+1)
 
 In order to get polynomial value in some point _x_, call 
 
@@ -26,7 +26,7 @@ Some arithmetic operations are available.
 Integration and differentiation. 
 
     b:int()                  -- argument can be used to define the free ratio, default is 0
-    a:der(2)                 -- return new polynomial and its value for x=2 (optional)
+    a:der():val(2)           -- return new polynomial and its value for x=2 (optional)
 
 Comparison.
 
