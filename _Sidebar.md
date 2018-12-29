@@ -14,3 +14,17 @@ Customization
 
 Modules 
 
+* [Arrays](https://github.com/mikhel1984/sonata/wiki/Example:-arrays)
+* [Arbitrary big integers](https://github.com/mikhel1984/sonata/wiki/Example:-bigint)
+* [Complex numbers](https://github.com/mikhel1984/sonata/wiki/Example:-complex)
+* [Constants](https://github.com/mikhel1984/sonata/wiki/Example:-const)
+* [Files and text](https://github.com/mikhel1984/sonata/wiki/Example:-files)
+* [Gnuplot connection](https://github.com/mikhel1984/sonata/wiki/Example:-gnuplot)
+* [Graphs](https://github.com/mikhel1984/sonata/wiki/Example:-graph)
+* [Matrices](https://github.com/mikhel1984/sonata/wiki/Example:-matrix)
+* [Numerical calculations](https://github.com/mikhel1984/sonata/wiki/Example:-numeric)
+* [Polynomials](https://github.com/mikhel1984/sonata/wiki/Example:-polynom)
+* [Rational numbers](https://github.com/mikhel1984/sonata/wiki/Example:-rational)
+* [Special functions](https://github.com/mikhel1984/sonata/wiki/Example:-special)
+* [Elements of statistic](https://github.com/mikhel1984/sonata/wiki/Example:-stat)
+* [Units of measurement](https://github.com/mikhel1984/sonata/wiki/Example:-units)
