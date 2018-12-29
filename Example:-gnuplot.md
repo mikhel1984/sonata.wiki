@@ -65,4 +65,4 @@ In order to simplify work with tables, you can use them as objects.
     g:plot()                         -- plot the result
     print(g)                         -- print content
     g2 = g:copy()                    -- make copy of all options
-    g2:isavailable()                 -- check the list of options
+    g2:isAvailable()                 -- check the list of options
