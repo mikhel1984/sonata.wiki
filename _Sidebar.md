@@ -24,6 +24,7 @@
 * [Matrices](https://github.com/mikhel1984/sonata/wiki/Example:-matrix)
 * [Numerical calculations](https://github.com/mikhel1984/sonata/wiki/Example:-numeric)
 * [Polynomials](https://github.com/mikhel1984/sonata/wiki/Example:-polynom)
+* [Quaternions](https://github.com/mikhel1984/sonata/wiki/Example:-quaternion)
 * [Rational numbers](https://github.com/mikhel1984/sonata/wiki/Example:-rational)
 * [Special functions](https://github.com/mikhel1984/sonata/wiki/Example:-special)
 * [Elements of statistic](https://github.com/mikhel1984/sonata/wiki/Example:-stat)
