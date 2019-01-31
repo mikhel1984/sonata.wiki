@@ -31,7 +31,7 @@ Quaternion can be transformed into unit with the help of function _normalize_ wh
     m = a:toRot()    -- return equal rotation matrix 3x3
     a:toAA()         -- return angle and axis of rotation
     a:rotate({4,5,6}) -- apply rotation to the vector and return result
-    a:slerp(a,b,0.3) -- spherical linear interpolation
+    Quat.slerp(a,b,0.3) -- spherical linear interpolation
 
 Quaternion can also be created based on parameters of rotation.
 
