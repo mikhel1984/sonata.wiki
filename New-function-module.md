@@ -1,7 +1,7 @@
 ### How to add function
-Since **Sonata** modules are standard **Lua** modules, you just need to write the function in **Lua** without any additional requirements. But if you want also add description, remember about some key points. 
+Since **Sonata** modules are standard **Lua** modules, you just need to write the function in **Lua** without any additional requirements. But if you want also to add a description, remember about some key points. 
 
-Every module includes table _about_. Functions are the keys of this table, while the values are sequences of three strings: function name, function description and the name of subsection ("basic" in case of omitted subsection). For example, if you write the function for QR transform of the matrices, the result can be the following. 
+Every module includes a table _about_. Functions are the keys of this table, while the values are sequences of three strings: function name, function description and the name of subsection ("basic" in case of omitted subsection). For example, if you write the function for QR transform of the matrices, the result can be the following. 
 
     matrix.qr = function (m)
        -- some logic
