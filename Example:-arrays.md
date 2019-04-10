@@ -2,11 +2,11 @@ In order to work with arrays, add the appropriate module.
 
     import 'array'
 
-Default alias for this module is _Arr_. You can create an empty array by defining it dimensions. 
+Default alias for this module is _Arr_. You can create an empty array by defining its dimensions. 
 
     a = Arr {2,3,4}
 
-Note that the argument here is a table. Arrays in **Sonata** are sparse, so this operation doesn't allocate memory for all the elements. In order to set some value, specify its index (also in form of **Lua** table). The indexation starts with 1. Negative index denotes numeration from the 'end'.
+Note that the argument here is a table. Arrays in **Sonata** are sparse, so this operation doesn't allocate memory for all the elements. In order to set some value, specify its index (also in form of **Lua** table). The indexation starts at 1. Negative index denotes numeration from the 'end'.
 
     a:set({1,2,1}, 4)
 
@@ -18,7 +18,7 @@ return the saved value or _nil_ if the cell is empty. Operation
 
     #a
 
-show the capacity of the array, but not the current number of elements. Copy can be obtained with the help of 
+show the capacity of the array, but not the current number of elements. A copy can be obtained with the help of 
 
     b = a:copy()
 
@@ -49,8 +49,8 @@ In order to subtract a part of elements, specify the lower and upper bounds
 
     d = a:sub({1,1,1},{-1,-1,2})
 
-Elements of array can be obtained with the help of iterator method _next_:
+Elements of the array can be obtained with the help of the iterator method _next_:
 
     for i,v in a:next() do print(v) end
 
-Variables _i_ and _v_ denotes index and value correspondingly. 
+Variables _i_ and _v_ denote index and value correspondingly. 
