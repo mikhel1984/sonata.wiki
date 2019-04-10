@@ -2,7 +2,7 @@
 
     import 'gnuplot'
 
-Image parameters has to be defined as a **Lua** table, while each function is represented in its subtables. 
+Image parameters have to be defined as a **Lua** table, while each function is represented in its subtables. 
 
     a = {xrange={0,10},              -- interval for x, from 0 to 10
          {'2*sin(x)'}}               -- function is represented as a string
