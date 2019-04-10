@@ -2,7 +2,7 @@ In order to do some manipulations with graphs, load module
 
     import 'graph'
 
-Graph can be defined as a list of nodes/edges. 
+The graph can be defined as a list of nodes/edges. 
 
     a = Graph {'a','b',           -- nodes
                {'a','c'},         -- edge (default weight is 1)
