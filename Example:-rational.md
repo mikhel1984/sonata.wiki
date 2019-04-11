@@ -1,4 +1,4 @@
-Rational number can be represented as ratio of two integers. So, all the results of manipulations also should be representable in such way. 
+A rational number can be represented as a ratio of two integers. So, all the results of manipulations also should be representable in such way. 
 
     import 'rational'
 
@@ -24,12 +24,12 @@ Arithmetic operations
     a / b
     a ^ 4
 
-Comparison also works.
+The comparison also works.
 
     a > b
     a ~= b
     a <= a
 
-Auxilary method.
+Auxiliary method.
 
     Rat.gcd(125,65)           -- greatest common division    
