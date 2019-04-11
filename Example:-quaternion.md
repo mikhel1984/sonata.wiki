@@ -2,12 +2,12 @@ The module provides some functions for working with quaternions.
 
     import 'quaternion'
 
-Object can be created using two construction:
+The object can be created using two construction:
 
     a = Quat {1,2,3,4}    -- list of coefficients w-x-y-z
     b = Quat {w=3, x=4}   -- explicit declaration
 
-In both cases omitted coefficients will be equal to zero. 
+In both cases, omitted coefficients will be equal to zero. 
 
 Basic operations are:
 
