@@ -1,10 +1,10 @@
-This module contains functions for numerical solution of different mathematical problems, like search of the equation roots of integration.
+This module contains functions for the numerical solution of different mathematical problems, like the search of the equation roots of integration.
 
     import 'numeric'
 
-Parameter _Num.TOL_ contains the accuracy of solution that functions try to achieve. Default value is 0.001. Most methods require **Lua** function as the first argument.
+Parameter _Num.TOL_ contains the accuracy of solution that functions try to achieve. The default value is 0.001. Most methods require **Lua** function as the first argument.
 
-Root of equation _f(x)=0_ (in current example _sin(x)=0_) can be found using the following functions. The first approach requires interval for the root localization, while the second just needs in initial approximation. 
+Root of equation _f(x)=0_ (in current example _sin(x)=0_) can be found using the following functions. The first approach requires interval for the root localization, while the second just needs an initial approximation. 
 
     Num.solve(math.sin, math.pi*0.5, math.pi*1.5)   -- method of chords
     Num.Newton(math.sin, math.pi*0.7)               -- Newton's method
