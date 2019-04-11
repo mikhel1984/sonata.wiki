@@ -1,4 +1,4 @@
-Matrices are a powerful tool in many areas of science and technology. Many matrix operations are implemented in **Sonata** too. Load operation is typical. 
+Matrices are a powerful tool in many areas of science and technology. Many matrix operations are implemented in **Sonata** too. The load operation is typical. 
 
     import 'matrix'
 
