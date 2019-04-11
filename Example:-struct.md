@@ -2,7 +2,7 @@ This module contains some common data structures.
 
     import 'struct'
 
-There are foolowing objects are available.
+There are following objects are available.
 
 Stack. 
 
