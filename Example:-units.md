@@ -2,7 +2,7 @@ This module can be used in order to take into account units during the calculati
 
     import 'units'
 
-Constructor allows to use arbitrary unit names. Part of standard prefixes are predefined in table _Unit.prefix_, you can supplement or change it. 
+Constructor allows using arbitrary unit names. Part of standard prefixes are predefined in table _Unit.prefix_, you can supplement or change it. 
 
     a = Unit(1,'m/s')
     b = a:copy()
