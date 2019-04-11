@@ -1,8 +1,8 @@
-Module contains some functions for the statistical analyze of the data.
+The module contains some functions for the statistical analysis of the data.
 
     import 'stat'
 
-Data should be represented as **Lua** table. Weights are also could be defined.
+Data should be represented as a **Lua** table. Weights are also could be defined.
 
     X = {3,2,5,6,3,4,3,1}     -- data
     w = {1,1,0,1,2,2,1,1}     -- weights
