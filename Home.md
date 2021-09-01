@@ -1,4 +1,4 @@
-**Sonata LC** is a **Lua** based program for mathematical computations. It is also a library of objects and functions for solving different mathematical tasks. Each module is independent of others and can be used standalone. 
+**Sonata** is a **Lua** based program for mathematical computations. It is also a library of objects and functions for solving different mathematical tasks. Each module is independent of others and can be used standalone. 
 
 The project follows the principles:
 * Simple console-based tool for mathematical calculations.
@@ -9,4 +9,4 @@ The project follows the principles:
 
 The program includes a help system for most of functions and modules. It also can be easily translated into other languages by adding localization files.
 
-**Sonata LC** works in standard **Lua** console interpreter. It requires version 5.3, but compatible with 5.1 and 5.2 as well. 
+**Sonata** works in standard **Lua** console interpreter. It requires version 5.3, but compatible with 5.1 and 5.2 as well. 
