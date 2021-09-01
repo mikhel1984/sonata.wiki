@@ -9,4 +9,4 @@ The project follows the principles:
 
 The program includes a help system for most of functions and modules. It also can be easily translated into other languages by adding localization files.
 
-**Sonata** works in standard **Lua** console interpreter. It requires version 5.3, but compatible with 5.1 and 5.2 as well. 
+**Sonata** works in standard **Lua** console interpreter. It requires version 5.3+, but compatible with 5.1 and 5.2 as well. 
