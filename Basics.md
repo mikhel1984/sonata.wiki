@@ -1,4 +1,4 @@
-**Sonata LC** is a **Lua** based program for mathematical calculations. It can be used in several ways. 
+**Sonata** is a **Lua** based program for mathematical calculations. It can be used in several ways. 
 
 ### Interactive mode
 You can interact with **Sonata** in **Matlab**-like style. There are two ways to call the program, each has its preferences and drawbacks. Default call uses an interpreter, defined in **Sonata**:
@@ -51,16 +51,12 @@ to show the list of modules.
 
     There are some additional functions, that could be useful, for example, for debugging. 
 
-    lctype(obj)           -- return type of the standard or **Sonata** object
-    flip(tbl)             -- print the table content, for long lists it asks about continuation
+    Type(obj)           -- return type of the standard or **Sonata** object
+    Print(tbl)             -- print the table content, for long lists it asks about continuation
 
 If you have a script, call it with the help of standard function
 
     dofile 'script_name'
-
-or its synonym
-
-    run 'script_name'
 
 ### File execution
 Another way to execute your scripts is to write file name (or names) in program arguments. In this case, the program will be closed after execution of the last file.
