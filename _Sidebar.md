@@ -8,6 +8,5 @@
 
 **Customization**
 
-* [Localization](https://github.com/mikhel1984/sonata/wiki/Localization)
 * [New module](https://github.com/mikhel1984/sonata/wiki/New-function-module)
 * [Testing](https://github.com/mikhel1984/sonata/wiki/Tests)
